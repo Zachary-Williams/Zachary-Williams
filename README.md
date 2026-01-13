@@ -1,4 +1,4 @@
-Hello there, I'm Zachary Williams!
+#Hello there, I'm Zachary Williams!
 I am a first-year student at Wright State University, studying Computer Science 💻
 
 #Projects
